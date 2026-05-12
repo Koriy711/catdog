@@ -1,0 +1,5 @@
+train: D:/yx/zuoyesan/ultralytics-main/dataset/aquarium_pretrain/train
+val: D:/yx/zuoyesan/ultralytics-main/dataset/aquarium_pretrain/valid
+
+nc: 7
+names: ['fish', 'jellyfish', 'penguin', 'puffin', 'shark', 'starfish', 'stingray']
